@@ -7,6 +7,7 @@ lose.mp3     1st na aane pe
 finish.mp3   finish line pe
 stomp.mp3    dushman ya dost ke sar pe kudne pe
 squish.mp3   jab koi tumhare sar pe kude
+stink.mp3    GANDU ka badbu blast
 crusher.mp3  bhaari machine girne pe
 pass.mp3     overtake karne pe
 go.mp3       race start (GO!)
